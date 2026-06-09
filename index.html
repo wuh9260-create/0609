@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>日本知名建築物地標景點</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Helvetica Neue", Arial, "Hiragino Sans", sans-serif;
+      background: #f5f5f5;
+      color: #333;
+      line-height: 1.8;
+    }
+    header {
+      background: linear-gradient(135deg, #b22222, #e04848);
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    header h1 { font-size: 2.4em; margin-bottom: 10px; letter-spacing: 2px; }
+    header p { font-size: 1.1em; opacity: 0.9; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+    .landmark {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      margin-bottom: 50px;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+    .landmark:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    }
+    .landmark-img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      display: block;
+    }
+    .landmark-body { padding: 35px; }
+    .landmark-body h2 {
+      font-size: 1.8em;
+      color: #b22222;
+      margin-bottom: 5px;
+    }
+    .landmark-body .sub { color: #888; font-size: 0.95em; margin-bottom: 15px; }
+    .landmark-body p { margin-bottom: 12px; }
+    .info-grid {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 8px 20px;
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid #eee;
+      font-size: 0.95em;
+    }
+    .info-grid dt { color: #b22222; font-weight: bold; }
+    .btn-more {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 28px;
+      background: #b22222;
+      color: #fff;
+      border-radius: 6px;
+      font-size: 1em;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .btn-more:hover { background: #8b1a1a; }
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #999;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>日本知名建築物地標景點</h1>
+  <p>兩個極具代表性的日本經典建築</p>
+</header>
+
+<div class="container">
+
+  <!-- 東京タワー -->
+  <a href="tokyo-tower.html" class="landmark">
+    <img class="landmark-img" src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?w=1000&q=80" alt="東京タワー">
+    <div class="landmark-body">
+      <h2>東京タワー</h2>
+      <div class="sub">Tokyo Tower ｜ 東京都港区</div>
+      <p>
+        1958 年に開業した東京のシンボル。高さ 333m の赤い鉄塔は、
+        当時の東京タワーは世界最高の自立式鉄塔として建設されました。
+        大展望台からは東京の街並みを一望でき、夜にはライトアップが
+        訪れる人々を魅了します。
+      </p>
+      <dl class="info-grid">
+        <dt>所在地</dt><dd>東京都港区芝公園 4-2-8</dd>
+        <dt>建設年</dt><dd>1958 年</dd>
+        <dt>高さ</dt><dd>333 m</dd>
+        <dt>設計者</dt><dd>内藤多仲</dd>
+      </dl>
+      <span class="btn-more">了解更多 →</span>
+    </div>
+  </a>
+
+  <!-- 金閣寺 -->
+  <a href="kinkakuji.html" class="landmark">
+    <img class="landmark-img" src="https://images.unsplash.com/photo-1570459027562-4a916cc6113f?w=1000&q=80" alt="金閣寺">
+    <div class="landmark-body">
+      <h2>金閣寺</h2>
+      <div class="sub">Kinkaku-ji ｜ 京都府京都市</div>
+      <p>
+        正式名称を鹿苑寺といい、金箔で覆われた舎利殿「金閣」が
+        あまりにも有名な臨済宗の寺院。1397 年に足利義満が建立。
+        鏡湖池に映る黄金の姿は圧巻で、四季折々の美しい景観が
+        国内外から多くの観光客を集めています。
+      </p>
+      <dl class="info-grid">
+        <dt>所在地</dt><dd>京都府京都市北区金閣寺町 1</dd>
+        <dt>建立年</dt><dd>1397 年（応永 4 年）</dd>
+        <dt>世界遺産</dt><dd>1994 年登録</dd>
+        <dt>宗派</dt><dd>臨済宗相国寺派</dd>
+      </dl>
+      <span class="btn-more">了解更多 →</span>
+    </div>
+  </a>
+
+</div>
+
+<footer>
+  &copy; 2026 日本知名建築物地標景點
+</footer>
+
+</body>
+</html>

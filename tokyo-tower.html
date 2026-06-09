@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>東京タワー ｜ 詳細介紹</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Helvetica Neue", Arial, "Hiragino Sans", sans-serif;
+      background: #f5f5f5;
+      color: #333;
+      line-height: 1.9;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      height: 550px;
+      overflow: hidden;
+    }
+    .hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.7), transparent 60%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 50px 60px;
+      color: #fff;
+    }
+    .hero-overlay h1 { font-size: 3em; margin-bottom: 8px; letter-spacing: 3px; }
+    .hero-overlay p { font-size: 1.15em; opacity: 0.85; }
+
+    /* Nav */
+    .back-link {
+      display: inline-block;
+      margin: 30px 0 0 60px;
+      color: #b22222;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1em;
+    }
+    .back-link:hover { text-decoration: underline; }
+
+    /* Section */
+    .container { max-width: 960px; margin: 0 auto; padding: 0 20px 60px; }
+    .section {
+      background: #fff;
+      border-radius: 12px;
+      padding: 40px;
+      margin-top: 40px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    }
+    .section h2 {
+      font-size: 1.7em;
+      color: #b22222;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 3px solid #b22222;
+    }
+    .section p { margin-bottom: 14px; }
+    .section ul { margin: 10px 0 14px 24px; }
+    .section li { margin-bottom: 6px; }
+
+    .section-img {
+      width: 100%;
+      border-radius: 8px;
+      margin: 20px 0;
+    }
+
+    /* Info table */
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 16px;
+    }
+    .info-table th, .info-table td {
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid #eee;
+    }
+    .info-table th {
+      width: 160px;
+      color: #b22222;
+      font-weight: bold;
+      background: #fdf5f5;
+    }
+
+    /* Highlight box */
+    .highlight {
+      background: linear-gradient(135deg, #b22222, #e04848);
+      color: #fff;
+      border-radius: 12px;
+      padding: 30px 36px;
+      margin-top: 24px;
+    }
+    .highlight h3 { font-size: 1.3em; margin-bottom: 12px; }
+    .highlight ul { margin-left: 20px; }
+    .highlight li { margin-bottom: 6px; }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #999;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Hero -->
+<div class="hero">
+  <img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?w=1400&q=80" alt="東京タワー夜景">
+  <div class="hero-overlay">
+    <h1>東京タワー</h1>
+    <p>Tokyo Tower ｜ 東京都港区芝公園 4-2-8</p>
+  </div>
+</div>
+
+<a href="index.html" class="back-link">← 返回首頁</a>
+
+<div class="container">
+
+  <!-- 歷史 -->
+  <div class="section">
+    <h2> 歷史</h2>
+    <p>
+      東京タワーは 1958 年（昭和 33 年）12 月 23 日に完成・開業しました。
+      戦後の高度経済成長期に、テレビ電波の送信塔として建設されたもので、
+      高さ 333m は当時世界一の自立式鉄塔でした。
+    </p>
+    <p>
+      設計者は建築家・内藤多仲（ないとう たなか）氏で、同じく
+      通天閣や横浜ランドマークタワーの設計でも知られています。
+      建設費は当時の金額で約 33 億円、鉄の使用量は約 4,000 トンに達しました。
+    </p>
+    <p>
+      塔の赤と白の塗り分けは、航空法の規定により航空障害物として
+      識別しやすくするために選ばれたカラーで、オランダの
+      エフェルト塔に着想を得たと言われています。
+    </p>
+    <p>
+      2012 年には隣接して東京スカイツリーが完成しましたが、
+      タワーの存在意義は色褪せることなく、むしろレトロな味わいが
+      再評価され、現在も年間数百万人が訪れる人気スポットです。
+    </p>
+  </div>
+
+  <!-- 地理 -->
+  <div class="section">
+    <h2> 地理</h2>
+    <p>
+      東京タワーは、東京都港区芝公園に位置しています。
+      都心からも近く、芝公園は緑豊かな都市公園として知られています。
+    </p>
+    <p>
+      塔のすぐそばには増上寺という歴史ある寺院があり、
+      古と新のコントラストが魅力のエリアです。
+      また、浜松町や東京タワー前はオフィス街や高級ホテルが立ち並び、
+      繁華な街並みが広がっています。
+    </p>
+    <table class="info-table">
+      <tr><th>所在地</th><td>東京都港区芝公園 4-2-8</td></tr>
+      <tr><th>最寄駅</th><td>赤羽橋駅（都営大江戸線）步行 7 分</td></tr>
+      <tr><th>標高</th><td>展望台の高さは約 250m（大展望台）</td></tr>
+      <tr><th>エリア</th><td>東京タワー前〜芝公園エリア</td></tr>
+    </table>
+  </div>
+
+  <!-- 人文 -->
+  <div class="section">
+    <h2> 人文</h2>
+    <p>
+      東京タワーは単なる送信塔ではなく、日本人の心に深く刻まれた
+      「戦後復興」の象徴です。昭和の時代を代表する建造物として、
+      多くの映画・アニメ・ドラマの舞台にもなってきました。
+    </p>
+    <p>
+      特に冬季の「ホワイトイルミネーション」や、七夕の「タワー七夕プロジェクト」、
+      クリスマスのライトアップなど、季節に合わせたイベントが
+      訪れる人々に特別な体験を提供しています。
+    </p>
+    <p>
+      展望台からは富士山や東京スカイツリーを望むことができ、
+      日本の伝統と近代が融合する風景を一望できる貴重なスポットです。
+      夜にはオレンジ色にライトアップされ、東京の夜景を彩る存在として
+      世界中で親しまれています。
+    </p>
+    <img class="section-img" src="https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?w=1000&q=80" alt="東京タワー周辺">
+  </div>
+
+  <!-- 展望台情報 -->
+  <div class="section">
+    <h2> 展望台・見どころ</h2>
+    <p>
+      東京タワーには二つの展望台があります。
+    </p>
+    <table class="info-table">
+      <tr><th>大展望台</th><td>地上 150m に位置。東京の360度パノラマを一望。入場料は大人1,200円（2024年現在）</td></tr>
+      <tr><th>特別展望台</th><td>地上 250m に位置。さらに広い視野と特別な眺めを提供。入場料は追加1,000円</td></tr>
+    </table>
+    <p>
+      展望台には「東京タワー展望台ミュージアム」もあり、
+      タワーの歴史や建設当時の資料を閲覧できます。
+    </p>
+    <p>
+      塔の足元には「東京タワー フットタウン」という商業施設が併設されており、
+      レストランやショップ、水族館（アクアパーク品川の出店）などが揃っています。
+    </p>
+  </div>
+
+  <!-- 交通 -->
+  <div class="section">
+    <h2> 交通動線</h2>
+    <table class="info-table">
+      <tr><th>電車</th><td>
+        都営大江戸線「赤羽橋駅」徒歩 7 分<br>
+        JR・東京メトロ「浜松町駅」徒歩 10 分<br>
+        都営三田線「御成門駅」徒歩 6 分
+      </td></tr>
+      <tr><th>バス</th><td>
+        都営バス「東京タワー前」下車すぐ
+      </td></tr>
+      <tr><th>車</th><td>
+        首都高速都心環状線「飯倉IC」から約 5 分
+      </td></tr>
+      <tr><th>料金</th><td>
+        大展望台：大人 1,200円 / 中学生 1,000円 / 小学生 700円<br>
+        特別展望台：追加 1,000円
+      </td></tr>
+      <tr><th>営業時間</th><td>
+        9:00 〜 23:00（最終入場 22:30）※季節により変動あり
+      </td></tr>
+    </table>
+  </div>
+
+  <!-- 旅遊美食 -->
+  <div class="section">
+    <h2> 旅遊美食</h2>
+    <p>
+      東京タワー周辺には多くのレストランやカフェが点在しています。
+      塔を眺めながら食事を楽しめるスポットも多く、観光とグルメを
+      同時に楽しめるのが魅力です。
+    </p>
+    <div class="highlight">
+      <h3>おすすめグルメスポット</h3>
+      <ul>
+        <li><strong>東京タワー フットタウン内レストラン</strong> — 和食・洋食・カフェが充実</li>
+        <li><strong>増上寺周辺</strong> — 歴史ある通りに老舗の和菓子店や茶屋が集まる</li>
+        <li><strong>浜松町〜銀座方面</strong> — 高級フレンチから居酒屋まで幅広い選択肢</li>
+        <li><strong>築地場外市場</strong> — タクシーで約10分。新鮮な海鮮丼や寿司が味わえる</li>
+      </ul>
+    </div>
+    <p>
+      特に「東京タワー フットタウン」には、展望台からの帰り際に
+      グルメを楽しめるフードコートやレストランが集まっており、
+      ファミリーからカップルまで幅広い層に人気です。
+    </p>
+    <p>
+      また、増上寺の参道には抹茶スイーツや和菓子のお店が並び、
+      日本の伝統的な味わいも楽しむことができます。
+    </p>
+  </div>
+
+</div>
+
+<footer>
+  &copy; 2026 日本知名建築物地標景點
+</footer>
+
+</body>
+</html>
